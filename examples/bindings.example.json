@@ -1,0 +1,7 @@
+{
+  "corp_id": "wwExampleOnly",
+  "agent_id": "1000001",
+  "bindings": [
+    {"user_id": "demo_user", "account_id": "example-001", "active": true}
+  ]
+}
